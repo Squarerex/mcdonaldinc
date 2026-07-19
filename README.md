@@ -2,6 +2,10 @@
 
 A fast, static, mobile-first redesign concept for C. F. McDonald Electric, Inc. It uses public business information and existing public project photography from McDonald's current website.
 
+## Live website
+
+[View the deployed McDonald Electric website](https://squarerex.github.io/mcdonaldinc/)
+
 ## Deploy
 
 No build step or runtime dependencies are required. Publish the repository root through GitHub Pages or another static host.
